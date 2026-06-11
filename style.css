@@ -1,0 +1,175 @@
+/* Configurações Gerais e Variáveis de Cor (Identidade Visual Própria) */
+:root {
+    --cor-fundo: #f4f7f5;
+    --cor-card: #ffffff;
+    --cor-texto: #2c3e50;
+    --cor-primaria: #27ae60; /* Verde Sustentável */
+    --cor-secundaria: #2980b9; /* Azul Água */
+    --transicao: all 0.3s ease;
+}
+
+/* Modo Escuro */
+body.dark-mode {
+    --cor-fundo: #1a1a1a;
+    --cor-card: #2d2d2d;
+    --cor-texto: #f5f5f5;
+    --cor-primaria: #2ecc71;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    transition: var(--transicao);
+    line-height: 1.6;
+}
+
+/* Layout Flexbox do Cabeçalho e Rodapé */
+header {
+    background-color: var(--cor-primaria);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.subtitulo {
+    font-style: italic;
+    opacity: 0.9;
+    margin-bottom: 10px;
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+/* Estilização dos Elementos (Cards) */
+.card {
+    background-color: var(--cor-card);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    transition: var(--transicao);
+}
+
+.grupo-input {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: var(--cor-card);
+    color: var(--cor-texto);
+}
+
+/* Botões com Feedback Visual (Hover) */
+.btn-principal, .btn-secundario {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: var(--transicao);
+}
+
+.btn-principal {
+    background-color: var(--cor-primaria);
+    color: white;
+    width: 100%;
+}
+
+.btn-principal:hover {
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+}
+
+.btn-secundario {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.btn-secundario:hover {
+    background-color: white;
+    color: var(--cor-primaria);
+}
+
+/* Grid de Soluções */
+.solucoes-grid {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.card-solucao {
+    flex: 1;
+    min-width: 220px;
+    background-color: var(--cor-card);
+    padding: 15px;
+    border-left: 5px solid var(--cor-secundaria);
+    border-radius: 4px;
+}
+
+/* Painel de Resultado Dinâmico */
+.oculto {
+    display: none;
+}
+
+.resultado-painel {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 4px;
+    background-color: rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.indicador-visual {
+    height: 10px;
+    width: 100%;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+    background-color: var(--cor-card);
+    border-top: 1px solid #ddd;
+}
+
+.tag-agrinho {
+    margin-top: 10px;
+    font-weight: bold;
+    color: var(--cor-primaria);
+    text-transform: uppercase;
+}
+
+/* RESPONSIVIDADE (Media Queries para Celulares) */
+@media (max-width: 600px) {
+    .solucoes-grid {
+        flex-direction: column;
+    }
+    
+    header h1 {
+        font-size: 1.5rem;
+    }
+}
